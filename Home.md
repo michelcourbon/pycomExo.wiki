@@ -1,4 +1,4 @@
-Welcome to the pycomExo wiki! this is the users manual
+users manual
 ==================
 step by step
 
